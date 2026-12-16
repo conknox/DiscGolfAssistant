@@ -110,11 +110,8 @@ def main():
         if choice == "Q":
             break
           
-
-
-
-        if choice == "Q":
-            break
+        else:
+            print("Please enter a valid choice")
 
 if __name__ == "__main__":
     main()
